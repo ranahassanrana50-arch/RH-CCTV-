@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RH CCTV & Network | Security & Networking Solutions Sargodha</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp tech & security icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#152033',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        cyan: {
+                            450: '#00d2ff',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-slate-950 overflow-x-hidden">
+
+    <!-- ==================== 1. HEADER & NAVIGATION ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-slate-950 font-extrabold text-xl shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-extrabold tracking-tight text-white leading-none">
+                            RH <span class="text-cyan-400">CCTV</span> & Network
+                        </span>
+                        <span class="block text-[11px] font-medium text-slate-400 tracking-wider uppercase mt-1">
+                            Sargodha Security Experts
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-300">
+                    <a href="#home" class="hover:text-cyan-400 transition-colors">Home</a>
+                    <a href="#services" class="hover:text-cyan-400 transition-colors">Services</a>
+                    <a href="#solutions" class="hover:text-cyan-400 transition-colors">Solutions</a>
+                    <a href="#packages" class="hover:text-cyan-400 transition-colors">Packages & Quote</a>
+                    <a href="#about" class="hover:text-cyan-400 transition-colors">About Us</a>
+                    <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA Buttons -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://wa.me/923279800609?text=Assalam-o-Alaikum%20RH%20CCTV%20%26%20Network,%20I%20would%20like%20to%20inquire%20about%20CCTV%20%26%20Networking%20services." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500 hover:text-slate-950 transition-all"
+                       title="Chat on WhatsApp">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </a>
+                    <a href="tel:03279800609" 
+                       class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/25 transition-all">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>Call Now: 0327-9800609</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle Button -->
+                <div class="flex items-center gap-2 lg:hidden">
+                    <a href="tel:03279800609" class="md:hidden p-2.5 rounded-xl bg-cyan-500 text-slate-950 font-bold text-xs flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>0327-9800609</span>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="mobile-menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-2">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Home</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Services</a>
+            <a href="#solutions" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Solutions</a>
+            <a href="#packages" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Packages & Quote Calculator</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">About Us</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-cyan-400">Contact</a>
+            <div class="pt-3 grid grid-cols-2 gap-3">
+                <a href="tel:03279800609" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-cyan-500 text-slate-950 font-bold text-sm">
+                    <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+                <a href="https://wa.me/923279800609?text=Assalam-o-Alaikum%20RH%20CCTV%20%26%20Network,%20I%20need%20a%20quote." target="_blank" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold text-sm">
+                    <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="home" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950">
+        <!-- Decorative Background Glows -->
+        <div class="absolute top-20 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 right-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                        <span>Serving All Areas of Sargodha • Trust Plaza, Fatima Jinnah Road</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15]">
+                        Securing Homes &amp; Businesses in Sargodha with 
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
+                            HD CCTV &amp; Smart Networking
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        From crystal-clear night vision IP surveillance with mobile live viewing to high-speed structured Wi-Fi &amp; fiber networking—RH CCTV &amp; Network delivers neat, reliable, and genuine security installations across Sargodha.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-cyan-400 to-blue-600 hover:from-cyan-300 hover:to-blue-500 text-slate-950 font-bold text-base shadow-xl shadow-cyan-500/20 transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                            <span>Book Free Site Survey</span>
+                        </a>
+                        <a href="#packages" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-semibold text-base transition-all">
+                            <i class="fa-solid fa-calculator text-cyan-400"></i>
+                            <span>Instant Quote Calculator</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="pt-6 grid grid-cols-3 gap-4 border-t border-slate-800/80 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-white">100%</p>
+                            <p class="text-xs text-slate-400">Original Hikvision &amp; Dahua</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-cyan-400">24/7</p>
+                            <p class="text-xs text-slate-400">Mobile Live Viewing Setup</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-white">Same-Day</p>
+                            <p class="text-xs text-slate-400">Sargodha On-Site Support</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Visual Card (Interactive Security Command Mockup) -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl bg-slate-900/90 border border-slate-800 p-5 sm:p-6 shadow-2xl">
+                        <!-- Top Status Bar -->
+                        <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-800">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                                <span class="ml-2 text-xs font-mono text-slate-400">NVR-LIVE-FEED // SARGODHA</span>
+                            </div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold border border-emerald-500/30">
+                                <i class="fa-solid fa-circle text-[8px] mr-1"></i> ONLINE
+                            </span>
+                        </div>
+
+                        <!-- Simulated 4-Channel Camera Grid -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Cam 1 -->
+                            <div class="relative rounded-2xl bg-slate-950 border border-slate-800 p-3.5 h-36 flex flex-col justify-between overflow-hidden group">
+                                <div class="flex justify-between items-center z-10">
+                                    <span class="text-[11px] font-mono bg-slate-900/90 px-2 py-0.5 rounded text-cyan-400">CAM 01 • GATE</span>
+                                    <span class="text-[10px] font-bold text-rose-400 animate-pulse">● REC</span>
+                                </div>
+                                <div class="my-auto text-center text-slate-700 group-hover:text-cyan-500/50 transition-colors">
+                                    <i class="fa-solid fa-video text-3xl"></i>
+                                </div>
+                                <div class="flex justify-between items-center text-[10px] text-slate-400 font-mono z-10">
+                                    <span>4K COLORVU</span>
+                                    <span>1080P/60FPS</span>
+                                </div>
+                            </div>
+
+                            <!-- Cam 2 -->
+                            <div class="relative rounded-2xl bg-slate-950 border border-slate-800 p-3.5 h-36 flex flex-col justify-between overflow-hidden group">
+                                <div class="flex justify-between items-center z-10">
+                                    <span class="text-[11px] font-mono bg-slate-900/90 px-2 py-0.5 rounded text-cyan-400">CAM 02 • OFFICE</span>
+                                    <span class="text-[10px] font-bold text-rose-400 animate-pulse">● REC</span>
+                                </div>
+                                <div class="my-auto text-center text-slate-700 group-hover:text-cyan-500/50 transition-colors">
+                                    <i class="fa-solid fa-eye text-3xl"></i>
+                                </div>
+                                <div class="flex justify-between items-center text-[10px] text-slate-400 font-mono z-10">
+                                    <span>DOME IP</span>
+                                    <span>AUDIO MIC</span>
+                                </div>
+                            </div>
+
+                            <!-- Cam 3 -->
+                            <div class="relative rounded-2xl bg-slate-950 border border-slate-800 p-3.5 h-36 flex flex-col justify-between overflow-hidden group">
+                                <div class="flex justify-between items-center z-10">
+                                    <span class="text-[11px] font-mono bg-slate-900/90 px-2 py-0.5 rounded text-cyan-400">CAM 03 • PARKING</span>
+                                    <span class="text-[10px] font-bold text-rose-400 animate-pulse">● REC</span>
+                                </div>
+                                <div class="my-auto text-center text-slate-700 group-hover:text-cyan-500/50 transition-colors">
+                                    <i class="fa-solid fa-moon text-3xl"></i>
+                                </div>
+                                <div class="flex justify-between items-center text-[10px] text-slate-400 font-mono z-10">
+                                    <span>IR NIGHT 40M</span>
+                                    <span>IP67 WEATHER</span>
+                                </div>
+                            </div>
+
+                            <!-- Network Status Box -->
+                            <div class="relative rounded-2xl bg-gradient-to-br from-cyan-950/60 to-slate-950 border border-cyan-500/30 p-3.5 h-36 flex flex-col justify-between">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-[11px] font-mono text-cyan-300">NET-CORE</span>
+                                    <i class="fa-solid fa-wifi text-cyan-400 text-xs"></i>
+                                </div>
+                                <div>
+                                    <p class="text-lg font-extrabold text-white">Gigabit LAN</p>
+                                    <p class="text-[11px] text-slate-400">PoE Switch &amp; Wi-Fi 6 Mesh Active</p>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-cyan-400 h-full w-11/12 rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Quick Contact Strip inside Card -->
+                        <div class="mt-4 p-3.5 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center">
+                                    <i class="fa-solid fa-headset text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400">Need Urgent Installation?</p>
+                                    <p class="text-sm font-bold text-white">0327-9800609</p>
+                                </div>
+                            </div>
+                            <a href="tel:03279800609" class="px-3.5 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs transition-colors">
+                                Call Direct
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 bg-slate-950 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-cyan-400 font-semibold text-sm uppercase tracking-wider">Our Core Expertise</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                    Complete Security &amp; Networking Services
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">
+                    Professional hardware supply, clean concealed wiring, and mobile configuration for homes, shops, plazas, schools, and factories in Sargodha.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1: CCTV Camera Installation -->
+                <div class="rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 p-7 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">CCTV Camera Installation</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            High-definition IP &amp; Analog HD surveillance systems with full-color night vision, motorized PTZ zoom, built-in microphones, and instant smartphone live viewing from anywhere in the world.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> 2MP, 4MP, 5MP &amp; 8MP 4K Cameras</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> ColorVu &amp; Full-Color Night Vision</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Android &amp; iOS Mobile App Setup</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Enterprise & Home Networking -->
+                <div class="rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 p-7 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/20 text-blue-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Enterprise &amp; Home Networking</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Eliminate dead Wi-Fi zones and messy cables. We design structured Cat6/Cat6A LAN networks, server racks, PoE switches, and seamless whole-home/office Wi-Fi Mesh systems.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> Whole-Building Wi-Fi Mesh &amp; Access Points</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> Structured Cabling &amp; Patch Panel Racks</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> Managed Routers, PoE Switches &amp; Fiber Links</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Access Control & Biometric Attendance -->
+                <div class="rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 p-7 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-fingerprint"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Access Control &amp; Biometric Systems</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Automate staff attendance and secure restricted doors with fingerprint, face-recognition, and RFID card terminals integrated with magnetic door locks.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> ZKTeco &amp; Hikvision Biometric Terminals</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Face Recognition &amp; RFID Door Locks</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Automated Payroll Attendance Software</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: Intercom & Video Door Phones -->
+                <div class="rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 p-7 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-door-open"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Intercom &amp; Video Door Phones</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            See, speak with, and unlock your main gate for visitors right from your indoor touchscreen monitor or mobile phone—ideal for modern houses and commercial offices.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> IP &amp; Analog Video Doorbells</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> Multi-Floor Office PABX &amp; Intercoms</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> Remote Electric Gate Lock Release</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5: Maintenance, Repair & DVR/NVR Config -->
+                <div class="rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 p-7 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Maintenance, Repair &amp; DVR/NVR</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Already have cameras that aren't recording or showing "No Video"? Our Sargodha technicians troubleshoot power supplies, BNC/RJ45 connectors, hard drives, and mobile app issues.
+                        </p>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-800 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> DVR/NVR Password Reset &amp; Online Config</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Surveillance Hard Drive Replacement</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Annual Maintenance Contracts (AMC)</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6: Custom Solar & Backup Power for Security -->
+                <div id="solutions" class="rounded-3xl bg-gradient-to-br from-slate-900 to-cyan-950/40 border border-cyan-500/30 p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">24/7 Uninterrupted Security Solutions</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Load-shedding shouldn't blind your security. We integrate dedicated DC UPS backups and solar-powered 4G cameras for farms, warehouses, and construction sites around Sargodha.
+                        </p>
+                    </div>
+                    <a href="#contact" class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm transition-colors">
+                        <span>Request Custom Solution</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. PACKAGES & INTERACTIVE QUOTE CALCULATOR ==================== -->
+    <section id="packages" class="py-20 bg-slate-900/50 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-cyan-400 font-semibold text-sm uppercase tracking-wider">Transparent Pricing &amp; Estimator</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                    Popular Security Packages &amp; Quote Calculator
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">
+                    Choose a ready-to-install kit or customize your exact camera and networking requirements below for an instant estimate.
+                </p>
+            </div>
+
+            <!-- Starter Packages Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+                <!-- Package 1 -->
+                <div class="rounded-3xl bg-slate-900 border border-slate-800 p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-cyan-400 text-xs font-bold mb-4">HOME STARTER KIT</span>
+                        <h3 class="text-2xl font-extrabold text-white">4-Camera HD Package</h3>
+                        <p class="text-slate-400 text-sm mt-2">Ideal for 5-10 Marla houses, small shops, and clinics in Sargodha.</p>
+                        <div class="my-6 pb-6 border-b border-slate-800">
+                            <span class="text-xs text-slate-400 uppercase block">Starting From</span>
+                            <span class="text-3xl font-extrabold text-white">PKR 36,500</span>
+                            <span class="text-xs text-slate-400 block mt-1">*Includes complete installation</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 4x 2MP HD Night Vision Cameras</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 4-Channel 1080p DVR Recorder</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 500GB Surveillance Hard Drive</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> Up to 60m Pure Copper Cable &amp; Power Supply</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> Free Mobile Live View Setup</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectPackage('4-Camera Home Starter Kit (PKR 36,500)')" class="w-full py-3.5 rounded-2xl bg-slate-800 hover:bg-cyan-500 text-white hover:text-slate-950 font-bold text-sm transition-all">
+                        Book This Package
+                    </button>
+                </div>
+
+                <!-- Package 2 (Featured) -->
+                <div class="rounded-3xl bg-slate-900 border-2 border-cyan-400 p-7 flex flex-col justify-between relative shadow-2xl shadow-cyan-500/10">
+                    <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 text-xs font-extrabold uppercase tracking-wide">
+                        Most Popular
+                    </div>
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-bold mb-4">OFFICE / COMMERCIAL KIT</span>
+                        <h3 class="text-2xl font-extrabold text-white">8-Camera ColorVu Kit</h3>
+                        <p class="text-slate-400 text-sm mt-2">Complete 360° coverage for plazas, showrooms, schools, and large residences.</p>
+                        <div class="my-6 pb-6 border-b border-slate-800">
+                            <span class="text-xs text-slate-400 uppercase block">Starting From</span>
+                            <span class="text-3xl font-extrabold text-cyan-400">PKR 68,000</span>
+                            <span class="text-xs text-slate-400 block mt-1">*Includes complete installation</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 8x Full-Color Night Vision Cameras</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 8-Channel Smart Motion DVR/NVR</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 1TB Western Digital Purple HDD</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> 120m Copper Cable, PVC Conduits &amp; Box</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400"></i> Multi-User Mobile &amp; PC Live View</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectPackage('8-Camera Commercial Kit (PKR 68,000)')" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-cyan-400 to-blue-600 hover:from-cyan-300 hover:to-blue-500 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition-all">
+                        Book This Package
+                    </button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="rounded-3xl bg-slate-900 border border-slate-800 p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-blue-400 text-xs font-bold mb-4">NETWORKING &amp; WI-FI</span>
+                        <h3 class="text-2xl font-extrabold text-white">Smart Office / Home Wi-Fi</h3>
+                        <p class="text-slate-400 text-sm mt-2">High-speed structured LAN &amp; seamless roaming Wi-Fi for multi-story buildings.</p>
+                        <div class="my-6 pb-6 border-b border-slate-800">
+                            <span class="text-xs text-slate-400 uppercase block">Starting From</span>
+                            <span class="text-3xl font-extrabold text-white">PKR 24,000</span>
+                            <span class="text-xs text-slate-400 block mt-1">*Tailored to floor area</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blue-400"></i> Dual-Band Wi-Fi Mesh / Ceiling Access Points</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blue-400"></i> Gigabit PoE Switch &amp; Router Config</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blue-400"></i> Concealed Cat6 Structured Cabling</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blue-400"></i> Bandwidth Management &amp; Guest Wi-Fi</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blue-400"></i> On-Site Signal Heatmap Testing</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectPackage('Smart Office/Home Wi-Fi & Networking Setup')" class="w-full py-3.5 rounded-2xl bg-slate-800 hover:bg-blue-500 text-white hover:text-slate-950 font-bold text-sm transition-all">
+                        Book Network Setup
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interactive Quote Calculator -->
+            <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-10 shadow-2xl">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-800">
+                    <div>
+                        <span class="text-cyan-400 text-xs font-bold uppercase tracking-wider">Interactive Estimator</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Custom CCTV &amp; Network Quote Calculator</h3>
+                    </div>
+                    <div class="text-left md:text-right">
+                        <span class="text-xs text-slate-400 block">Estimated Total (Hardware + Fitting)</span>
+                        <span id="calc-total" class="text-3xl sm:text-4xl font-extrabold text-cyan-400">PKR 42,500</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Controls -->
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- System Type -->
+                        <div>
+                            <label for="calc-type" class="block text-sm font-semibold text-slate-300 mb-2">Camera Technology</label>
+                            <select id="calc-type" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm focus:outline-none focus:border-cyan-400">
+                                <option value="hd">HD Analog (2MP Night Vision)</option>
+                                <option value="colorvu" selected>HD ColorVu (24/7 Full Color + Audio)</option>
+                                <option value="ip4k">4MP/5MP IP PoE System (Ultra HD)</option>
+                            </select>
+                        </div>
+
+                        <!-- Number of Cameras -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="calc-cams" class="text-sm font-semibold text-slate-300">Number of Cameras</label>
+                                <span id="calc-cams-label" class="px-2.5 py-0.5 rounded-lg bg-cyan-500/10 text-cyan-400 font-bold text-sm">4 Cameras</span>
+                            </div>
+                            <input type="range" id="calc-cams" min="2" max="16" step="1" value="4" class="w-full accent-cyan-400 cursor-pointer h-2 bg-slate-800 rounded-lg">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                                <span>2 Cams</span>
+                                <span>8 Cams</span>
+                                <span>16 Cams</span>
+                            </div>
+                        </div>
+
+                        <!-- Recording Storage -->
+                        <div>
+                            <label for="calc-storage" class="block text-sm font-semibold text-slate-300 mb-2">Recording Backup Storage</label>
+                            <select id="calc-storage" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm focus:outline-none focus:border-cyan-400">
+                                <option value="500gb">500GB HDD (~12-15 Days Backup)</option>
+                                <option value="1tb" selected>1TB Surveillance HDD (~25-30 Days)</option>
+                                <option value="2tb">2TB Surveillance HDD (~45-60 Days)</option>
+                                <option value="4tb">4TB Enterprise HDD (~90+ Days)</option>
+                            </select>
+                        </div>
+
+                        <!-- Add-on Wi-Fi / Networking -->
+                        <div>
+                            <label for="calc-network" class="block text-sm font-semibold text-slate-300 mb-2">Networking / Wi-Fi Add-on</label>
+                            <select id="calc-network" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm focus:outline-none focus:border-cyan-400">
+                                <option value="none" selected>None (Use Existing Internet Router)</option>
+                                <option value="router">High-Gain Dual-Band Wi-Fi Router</option>
+                                <option value="mesh">2-Node Whole-Home/Office Wi-Fi Mesh</option>
+                                <option value="rack">4-Port LAN + Wall Mount Network Rack</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Summary & Send Action -->
+                    <div class="lg:col-span-4 rounded-2xl bg-slate-950 border border-slate-800 p-6 space-y-4">
+                        <h4 class="font-bold text-white text-base">Your Custom Specification:</h4>
+                        <p id="calc-summary" class="text-xs text-slate-300 leading-relaxed bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+                            4x HD ColorVu Cameras, 4-Ch DVR, 1TB Storage, Pure Copper Cabling &amp; Full Installation in Sargodha.
+                        </p>
+                        <button onclick="applyCustomQuote()" class="w-full py-3.5 px-4 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Lock Quote &amp; Book Survey</span>
+                        </button>
+                        <a id="calc-whatsapp-btn" href="https://wa.me/923279800609" target="_blank" class="w-full py-3 px-4 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 font-semibold text-xs transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>Send This Estimate on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. WHY CHOOSE US & LOCATION SECTION ==================== -->
+    <section id="about" class="py-20 bg-slate-950 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Column: Why Choose RH CCTV & Network -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-cyan-400 font-semibold text-sm uppercase tracking-wider">Why Choose RH CCTV &amp; Network</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                        Trusted Local Security &amp; IT Partner in Sargodha
+                    </h2>
+                    <p class="text-slate-400 text-base leading-relaxed">
+                        Located centrally at <strong class="text-white">Trust Plaza, Fatima Jinnah Road, Sargodha</strong>, RH CCTV &amp; Network combines authorized hardware brands with clean, concealed engineering. We don't just hang cameras—we build reliable surveillance and network infrastructure backed by fast local warranty support.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+                        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                            <i class="fa-solid fa-award text-cyan-400 text-xl mb-3"></i>
+                            <h4 class="font-bold text-white text-base">Authorized Genuine Brands</h4>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">100% original Hikvision, Dahua, TP-Link, Ubiquiti, and ZKTeco products with official serial verification.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                            <i class="fa-solid fa-bezier-curve text-cyan-400 text-xl mb-3"></i>
+                            <h4 class="font-bold text-white text-base">Neat &amp; Concealed Wiring</h4>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Weatherproof junction boxes, PVC ducting, and labeled patch panels that protect your building's aesthetics.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                            <i class="fa-solid fa-location-dot text-cyan-400 text-xl mb-3"></i>
+                            <h4 class="font-bold text-white text-base">Fast Sargodha On-Site Team</h4>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Immediate dispatch from Fatima Jinnah Road to Satellite Town, University Road, Queens Road, and surrounding areas.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+                            <i class="fa-solid fa-headset text-cyan-400 text-xl mb-3"></i>
+                            <h4 class="font-bold text-white text-base">24/7 Technical Assistance</h4>
+                            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Dedicated phone &amp; WhatsApp support at 0327-9800609 for mobile app setup and troubleshooting.</p>
+                        </div>
+                    </div>
+
+                    <!-- Brand Strip -->
+                    <div class="pt-4">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">Brands We Supply &amp; Configure</p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-300">HIKVISION</span>
+                            <span class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-300">DAHUA</span>
+                            <span class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-300">TP-LINK</span>
+                            <span class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-300">UBIQUITI</span>
+                            <span class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-300">ZKTECO</span>
+                            <span class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-300">WD PURPLE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Office Location Card -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-extrabold text-white">Visit Our Sargodha Office</h3>
+                                <p class="text-xs text-cyan-400 font-medium">Walk-in Demos &amp; Hardware Store</p>
+                            </div>
+                        </div>
+
+                        <!-- Stylized Interactive Map Card -->
+                        <div class="relative rounded-2xl bg-slate-950 border border-slate-800 p-5 overflow-hidden">
+                            <div class="flex items-start gap-3.5 relative z-10">
+                                <div class="w-10 h-10 rounded-full bg-rose-500/15 text-rose-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Office Address</p>
+                                    <p class="text-base font-bold text-white mt-0.5">Trust Plaza, Fatima Jinnah Road, Sargodha</p>
+                                    <p class="text-xs text-slate-400 mt-1">Punjab, Pakistan</p>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 pt-4 border-t border-slate-800/80 flex flex-wrap gap-2">
+                                <a href="https://www.google.com/maps/search/?api=1&query=Trust+Plaza+Fatima+Jinnah+Road+Sargodha" 
+                                   target="_blank" 
+                                   rel="noopener noreferrer"
+                                   class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold transition-colors">
+                                    <i class="fa-solid fa-map-location-dot text-cyan-400"></i>
+                                    <span>Open in Google Maps</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Direct Contact Details -->
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-950 border border-slate-800">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-phone text-cyan-400"></i>
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Direct Helpline / Call</span>
+                                        <span class="text-sm font-bold text-white">0327-9800609</span>
+                                    </div>
+                                </div>
+                                <button onclick="copyPhone()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 font-medium transition-colors" id="copy-phone-btn">
+                                    <i class="fa-regular fa-copy mr-1"></i> Copy
+                                </button>
+                            </div>
+
+                            <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-950 border border-slate-800">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-clock text-cyan-400"></i>
+                                    <div>
+                                        <span class="text-[11px] text-slate-400 block">Working Hours</span>
+                                        <span class="text-sm font-bold text-white">Mon – Sat: 9:30 AM – 8:30 PM</span>
+                                    </div>
+                                </div>
+                                <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full">24/7 Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT & SITE SURVEY FORM ==================== -->
+    <section id="contact" class="py-20 bg-slate-900/60 border-t border-slate-900">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-10 lg:p-12 shadow-2xl">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-cyan-400 font-semibold text-sm uppercase tracking-wider">Free Site Inspection in Sargodha</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                        Book a Free Quote or Site Survey
+                    </h2>
+                    <p class="text-slate-400 mt-2 text-sm sm:text-base">
+                        Fill out the form below or message us directly on WhatsApp. Our engineer will visit your location in Sargodha to recommend the best camera angles and cable routing.
+                    </p>
+                </div>
+
+                <!-- Interactive Survey Form -->
+                <form id="survey-form" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="cust-name" class="block text-sm font-semibold text-slate-300 mb-2">Your Full Name *</label>
+                            <input type="text" id="cust-name" required placeholder="e.g., Muhammad Ahmed" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3.5 text-sm focus:outline-none focus:border-cyan-400">
+                        </div>
+                        <div>
+                            <label for="cust-phone" class="block text-sm font-semibold text-slate-300 mb-2">Mobile / WhatsApp Number *</label>
+                            <input type="tel" id="cust-phone" required placeholder="e.g., 0300-1234567" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3.5 text-sm focus:outline-none focus:border-cyan-400">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="cust-address" class="block text-sm font-semibold text-slate-300 mb-2">Area / Address in Sargodha *</label>
+                            <input type="text" id="cust-address" required placeholder="e.g., Satellite Town Block C / Fatima Jinnah Rd" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3.5 text-sm focus:outline-none focus:border-cyan-400">
+                        </div>
+                        <div>
+                            <label for="cust-service" class="block text-sm font-semibold text-slate-300 mb-2">Service Needed *</label>
+                            <select id="cust-service" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3.5 text-sm focus:outline-none focus:border-cyan-400">
+                                <option value="CCTV Camera Installation">CCTV Camera Installation</option>
+                                <option value="Enterprise / Home Wi-Fi & Networking">Enterprise / Home Wi-Fi &amp; Networking</option>
+                                <option value="Access Control & Biometric Attendance">Access Control &amp; Biometric Attendance</option>
+                                <option value="Video Door Phone / Intercom">Video Door Phone / Intercom</option>
+                                <option value="CCTV Repair / DVR Maintenance">CCTV Repair / DVR Maintenance</option>
+                                <option value="Custom Package / Quote">Custom Package / Quote</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="cust-notes" class="block text-sm font-semibold text-slate-300 mb-2">Project Details / Selected Package (Optional)</label>
+                        <textarea id="cust-notes" rows="3" placeholder="Tell us how many cameras or rooms you want to cover..." class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm focus:outline-none focus:border-cyan-400"></textarea>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-center gap-4 pt-2">
+                        <button type="submit" class="w-full sm:flex-1 py-4 px-6 rounded-2xl bg-gradient-to-r from-cyan-400 to-blue-600 hover:from-cyan-300 hover:to-blue-500 text-slate-950 font-extrabold text-base shadow-xl shadow-cyan-500/20 transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span>Submit Survey Request</span>
+                        </button>
+                        <a href="tel:03279800609" class="w-full sm:w-auto py-4 px-6 rounded-2xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-phone text-cyan-400"></i>
+                            <span>Call 0327-9800609</span>
+                        </a>
+                    </div>
+                </form>
+
+                <!-- Instant Confirmation Message Box (Hidden until submit) -->
+                <div id="form-feedback" class="hidden mt-8 rounded-2xl bg-emerald-500/10 border border-emerald-500/40 p-6 text-center space-y-4">
+                    <div class="w-12 h-12 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center text-xl mx-auto">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Thank You! Your Site Survey Request is Ready</h3>
+                    <p id="feedback-text" class="text-sm text-slate-300 max-w-xl mx-auto">
+                        Our technical team at Trust Plaza, Fatima Jinnah Road, Sargodha has logged your request and will contact you shortly.
+                    </p>
+                    <div class="pt-2">
+                        <a id="feedback-whatsapp-link" href="https://wa.me/923279800609" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Send Directly via WhatsApp for Fastest Reply</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER ==================== -->
+    <footer class="bg-slate-950 border-t border-slate-900 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-900">
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-slate-950 font-extrabold text-lg">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <span class="text-lg font-extrabold text-white">RH <span class="text-cyan-400">CCTV</span> &amp; Network</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Sargodha's trusted provider of HD CCTV surveillance systems, enterprise Wi-Fi networking, biometric attendance, and smart security solutions.
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#home" class="hover:text-cyan-400 transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-cyan-400 transition-colors">Our Services</a></li>
+                        <li><a href="#packages" class="hover:text-cyan-400 transition-colors">CCTV Packages &amp; Quote</a></li>
+                        <li><a href="#about" class="hover:text-cyan-400 transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="hover:text-cyan-400 transition-colors">Book Free Site Survey</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Services -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Solutions</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>IP &amp; HD Night Vision CCTV</li>
+                        <li>Structured Cat6 &amp; Wi-Fi Mesh</li>
+                        <li>Biometric Attendance &amp; Locks</li>
+                        <li>Video Door Phones &amp; Intercoms</li>
+                        <li>DVR/NVR Repair &amp; Maintenance</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Info -->
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Contact Sargodha Office</h4>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-cyan-400 mt-1"></i>
+                            <span>Trust Plaza, Fatima Jinnah Road, Sargodha</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-cyan-400"></i>
+                            <a href="tel:03279800609" class="font-bold hover:text-cyan-400 transition-colors">0327-9800609</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                            <a href="https://wa.me/923279800609" target="_blank" class="hover:text-emerald-400 transition-colors">WhatsApp: 0327-9800609</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 RH CCTV &amp; Network Sargodha. All rights reserved.</p>
+                <p>Trust Plaza, Fatima Jinnah Road, Sargodha • Tel: 03279800609</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick WhatsApp Button (Mobile & Desktop) -->
+    <a href="https://wa.me/923279800609?text=Assalam-o-Alaikum%20RH%20CCTV%20%26%20Network,%20I%20want%20to%20inquire%20about%20CCTV/Networking." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp"
+       class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-2xl shadow-emerald-500/30 flex items-center justify-center text-3xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // 1. Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            mobileMenuIcon.className = isOpen ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuIcon.className = 'fa-solid fa-bars text-xl';
+            });
+        });
+
+        // 2. Interactive Quote Calculator Logic
+        const calcType = document.getElementById('calc-type');
+        const calcCams = document.getElementById('calc-cams');
+        const calcCamsLabel = document.getElementById('calc-cams-label');
+        const calcStorage = document.getElementById('calc-storage');
+        const calcNetwork = document.getElementById('calc-network');
+        const calcTotal = document.getElementById('calc-total');
+        const calcSummary = document.getElementById('calc-summary');
+        const calcWhatsappBtn = document.getElementById('calc-whatsapp-btn');
+
+        let latestCalculatedQuote = '';
+
+        function updateCalculator() {
+            const type = calcType.value;
+            const cams = parseInt(calcCams.value, 10);
+            const storage = calcStorage.value;
+            const network = calcNetwork.value;
+
+            calcCamsLabel.textContent = `${cams} Camera${cams > 1 ? 's' : ''}`;
+
+            // Base per-camera cost (camera + cable share + fitting)
+            const perCamRates = {
+                hd: 5200,
+                colorvu: 6800,
+                ip4k: 10500
+            };
+
+            const typeLabels = {
+                hd: 'HD Night Vision',
+                colorvu: 'HD ColorVu Full-Color',
+                ip4k: '4MP/5MP IP PoE'
+            };
+
+            // DVR/NVR channel tier cost
+            let recorderCost = 9500; // up to 4ch
+            let chLabel = '4-Ch';
+            if (cams > 4 && cams <= 8) {
+                recorderCost = 14500;
+                chLabel = '8-Ch';
+            } else if (cams > 8) {
+                recorderCost = 24000;
+                chLabel = '16-Ch';
+            }
+            if (type === 'ip4k') recorderCost += 5000;
+
+            // Storage costs
+            const storageRates = {
+                '500gb': 3800,
+                '1tb': 7500,
+                '2tb': 13500,
+                '4tb': 24000
+            };
+            const storageLabels = {
+                '500gb': '500GB HDD',
+                '1tb': '1TB Surveillance HDD',
+                '2tb': '2TB Surveillance HDD',
+                '4tb': '4TB Enterprise HDD'
+            };
+
+            // Networking add-on costs
+            const networkRates = {
+                none: 0,
+                router: 6500,
+                mesh: 18500,
+                rack: 14000
+            };
+            const networkLabels = {
+                none: 'No extra Wi-Fi hardware',
+                router: 'Dual-Band Wi-Fi Router',
+                mesh: '2-Node Wi-Fi Mesh System',
+                rack: '4-Port LAN + Wall Rack'
+            };
+
+            const total = (cams * perCamRates[type]) + recorderCost + storageRates[storage] + networkRates[network];
+            const formattedTotal = `PKR ${total.toLocaleString('en-PK')}`;
+
+            calcTotal.textContent = formattedTotal;
+
+            const summaryText = `${cams}x ${typeLabels[type]} Cameras, ${chLabel} ${type === 'ip4k' ? 'NVR' : 'DVR'}, ${storageLabels[storage]}, ${networkLabels[network]}, Pure Copper Cable & Sargodha Installation. Est: ${formattedTotal}`;
+            calcSummary.textContent = summaryText;
+            latestCalculatedQuote = summaryText;
+
+            const waMessage = encodeURIComponent(`Assalam-o-Alaikum RH CCTV & Network! I generated a custom quote on your website:\n\n${summaryText}\n\nPlease guide me further.`);
+            calcWhatsappBtn.href = `https://wa.me/923279800609?text=${waMessage}`;
+        }
+
+        calcType.addEventListener('change', updateCalculator);
+        calcCams.addEventListener('input', updateCalculator);
+        calcStorage.addEventListener('change', updateCalculator);
+        calcNetwork.addEventListener('change', updateCalculator);
+
+        // Initialize calculator on load
+        updateCalculator();
+
+        // 3. Select Package or Custom Quote & Scroll to Contact Form
+        function selectPackage(packageName) {
+            const serviceSelect = document.getElementById('cust-service');
+            const notesField = document.getElementById('cust-notes');
+            serviceSelect.value = 'Custom Package / Quote';
+            notesField.value = `Interested in: ${packageName}`;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('cust-name').focus(), 500);
+        }
+
+        function applyCustomQuote() {
+            selectPackage(latestCalculatedQuote);
+        }
+
+        // 4. Copy Phone Number Helper (Using execCommand for iFrame compatibility)
+        function copyPhone() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '03279800609';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById('copy-phone-btn');
+            btn.innerHTML = '<i class="fa-solid fa-check text-emerald-400 mr-1"></i> Copied!';
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fa-regular fa-copy mr-1"></i> Copy';
+            }, 2000);
+        }
+
+        // 5. Contact & Site Survey Form Submission
+        const surveyForm = document.getElementById('survey-form');
+        const formFeedback = document.getElementById('form-feedback');
+        const feedbackText = document.getElementById('feedback-text');
+        const feedbackWhatsappLink = document.getElementById('feedback-whatsapp-link');
+
+        surveyForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
+            const service = document.getElementById('cust-service').value;
+            const notes = document.getElementById('cust-notes').value.trim();
+
+            feedbackText.textContent = `Thank you, ${name}! We have prepared your site survey request for "${service}" at ${address}, Sargodha. Call 0327-9800609 anytime or tap below to send directly via WhatsApp.`;
+
+            const waText = encodeURIComponent(
+                `Assalam-o-Alaikum RH CCTV & Network!\n` +
+                `*New Site Survey / Quote Request*\n` +
+                `• Name: ${name}\n` +
+                `• Phone: ${phone}\n` +
+                `• Address: ${address}, Sargodha\n` +
+                `• Service: ${service}\n` +
+                (notes ? `• Details: ${notes}` : '')
+            );
+            feedbackWhatsappLink.href = `https://wa.me/923279800609?text=${waText}`;
+
+            formFeedback.classList.remove('hidden');
+            formFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+    </script>
+</body>
+</html>
